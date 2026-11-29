@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipes AI</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --ink:#f2f3f5; --muted:#a6acb8; --accent:#d6ff3b; }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 40px; margin: 0 0 8px; }
+  h1 span { color: var(--accent); }
+  p, li { color: var(--muted); line-height: 1.6; }
+  .card { background: var(--card); border-radius: 16px; padding: 20px 24px; margin: 20px 0; }
+  .yt { display:inline-flex; align-items:center; gap:8px; font-weight:600; color:var(--ink); }
+  .yt svg { width: 28px; height: 20px; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; border-top: 1px solid #2a2f3a; padding-top: 16px; font-size: 14px; }
+  footer a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Clipes <span>AI</span></h1>
+  <p>Ferramenta pessoal de um criador de conteúdo: corta as próprias lives em vídeos curtos e publica esses vídeos nas contas do próprio criador, no horário escolhido.</p>
+
+  <div class="card">
+    <p class="yt">
+      <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#ff0000"/><path d="M11 6l7 4-7 4z" fill="#fff"/></svg>
+      Usa os Serviços de API do YouTube
+    </p>
+    <p>Com a autorização do dono do canal (login do Google / OAuth 2.0), o Clipes AI envia os vídeos para o canal dele com título, descrição e horário de publicação, define a miniatura e lê as estatísticas dos vídeos do próprio canal. Não acessa canais de terceiros.</p>
+    <p>Ao usar o Clipes AI você concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. Veja também a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+  </div>
+
+  <div class="card">
+    <p><b style="color:var(--ink)">Como funciona</b></p>
+    <ul>
+      <li>Roda no computador do próprio criador (não há servidor central nem contas de outros usuários).</li>
+      <li>O criador conecta o próprio canal do YouTube e as próprias contas do Facebook, Instagram e TikTok.</li>
+      <li>Os vídeos são agendados numa grade de horários e publicados automaticamente.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <a href="privacidade.html">Política de Privacidade</a>
+    <a href="termos.html">Termos de Uso</a>
+    <a href="https://github.com/zikamells/clipes-fila/issues">Contato</a>
+  </footer>
+</main>
+</body>
+</html>
