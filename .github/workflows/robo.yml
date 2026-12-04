@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [robo]  # o PC acorda o robô (token só com Contents; workflow_dispatch pede Actions)
 permissions:
   contents: write
 concurrency:
