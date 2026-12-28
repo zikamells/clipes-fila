@@ -1,0 +1,8 @@
+{
+ "id": "141e90967d4846589a34b3457627f31a",
+ "network": "instagram",
+ "at": "2026-12-28T15:00:00+00:00",
+ "finished": "2026-12-28T17:10:31.634982+00:00",
+ "status": "failed",
+ "error": "o Instagram não processou o vídeo: Error: Media upload has failed with error code 2207082"
+}
